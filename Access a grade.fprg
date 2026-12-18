@@ -1,0 +1,52 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Baholash tizimi"/>
+        <attribute name="authors" value="Foydalanuvchi"/>
+        <attribute name="about" value="Ball asosida 5 ballik tizimda baho chiqaradi"/>
+        <attribute name="saved" value="2026-12-16 09:46:31 "/>
+        <attribute name="created" value="QURNSU47REVTS1RPUC1CR0MxN0tTOzIwMjYtMTItMTY7IjA5OjQxOjIyICI7MjYwMw=="/>
+        <attribute name="edited" value="QURNSU47REVTS1RPUC1CR0MxN0tTOzIwMjYtMTItMTY7IjA5OjQ2OjMxICI7MTsyNzE2"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="ball" type="Real" array="False" size=""/>
+            <declare name="baho" type="String" array="False" size=""/>
+            <output expression="&quot;Ballni kiriting (0-100):&quot;" newline="True"/>
+            <input variable="ball"/>
+            <while expression="ball &gt; 100">
+                <output expression="&quot;To'plagan balingiz 0-100 oralig'ida bo'lishi kerak.&quot;" newline="True"/>
+                <input variable="ball"/>
+            </while>
+            <if expression="ball &lt; 0 OR ball &gt; 100">
+                <then/>
+                <else>
+                    <if expression="ball &gt;= 85">
+                        <then>
+                            <assign variable="baho" expression="&quot;5 (a'lo)&quot;"/>
+                        </then>
+                        <else>
+                            <if expression="ball &gt;= 70">
+                                <then>
+                                    <assign variable="baho" expression="&quot;4 (yaxshi)&quot;"/>
+                                </then>
+                                <else>
+                                    <if expression="ball &gt;= 55">
+                                        <then>
+                                            <assign variable="baho" expression="&quot;3 (qoniqarli)&quot;"/>
+                                        </then>
+                                        <else>
+                                            <assign variable="baho" expression="&quot;2 (qoniqarsiz)&quot;"/>
+                                        </else>
+                                    </if>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                    <output expression="&quot;Sizning bahoyingiz: &quot; &amp; baho" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

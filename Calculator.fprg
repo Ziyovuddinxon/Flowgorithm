@@ -1,0 +1,59 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Ziyovuddinxon calculato4"/>
+        <attribute name="authors" value="ADMIN"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-16 10:18:09 "/>
+        <attribute name="created" value="QURNSU47REVTS1RPUC1CR0MxN0tTOzIwMjYtMTItMTY7IjA5OjU2OjUyICI7MjYxMg=="/>
+        <attribute name="edited" value="QURNSU47REVTS1RPUC1CR0MxN0tTOzIwMjYtMTItMTY7IjEwOjE4OjA5ICI7MTsyNzEy"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, c, d" type="Real" array="False" size=""/>
+            <declare name="amal" type="String" array="False" size=""/>
+            <output expression="&quot;Sonni kiriting.&quot;" newline="True"/>
+            <input variable="a"/>
+            <output expression="&quot;Amalni kiriting.(+,-,*,/)&quot;" newline="True"/>
+            <input variable="amal"/>
+            <assign variable="d" expression="1"/>
+            <assign variable="c" expression="0"/>
+            <while expression="d = 1">
+                <output expression="&quot;Navbatdagi sonni kiriting.&quot;" newline="True"/>
+                <input variable="b"/>
+                <if expression="amal == &quot;+&quot;">
+                    <then>
+                        <assign variable="a" expression="a + b"/>
+                    </then>
+                    <else>
+                        <if expression="amal == &quot;-&quot;">
+                            <then>
+                                <assign variable="a" expression="a - b"/>
+                            </then>
+                            <else>
+                                <if expression="amal == &quot;*&quot;">
+                                    <then>
+                                        <assign variable="a" expression="a * b"/>
+                                    </then>
+                                    <else>
+                                        <assign variable="a" expression="a / b"/>
+                                    </else>
+                                </if>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+                <output expression="&quot;Amalni kiriting.(+,-,*,/)&quot;" newline="True"/>
+                <input variable="amal"/>
+                <if expression="amal == &quot;=&quot;">
+                    <then>
+                        <assign variable="d" expression="2"/>
+                    </then>
+                    <else/>
+                </if>
+            </while>
+            <output expression="a" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

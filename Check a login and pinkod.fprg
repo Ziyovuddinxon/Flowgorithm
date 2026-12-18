@@ -1,0 +1,55 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Ziyovuddinxon Login"/>
+        <attribute name="authors" value="ADMIN"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-18 08:28:10 "/>
+        <attribute name="created" value="QURNSU47REVTS1RPUC1CR0MxN0tTOzIwMjYtMTItMTY7IjEwOjE5OjQwICI7MjYwMA=="/>
+        <attribute name="edited" value="QURNSU47REVTS1RPUC1CR0MxN0tTOzIwMjYtMTItMTY7IjEwOjM5OjUyICI7MjsyNzE0"/>
+        <attribute name="edited" value="VmljdHVzO0xBUFRPUC03NDZKQU5OUjsyMDI2LTEyLTE2OzA3OjIwOjM3IFBNOzE7MzA3Ng=="/>
+        <attribute name="edited" value="SHA7REVTS1RPUC1QMjBKTExJOzIwMjYtMTItMTg7IjA4OjI4OjEwICI7MTsyNTQ4"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="pin, parol, a" type="Integer" array="False" size=""/>
+            <declare name="login, logi" type="String" array="False" size=""/>
+            <declare name="b" type="Boolean" array="False" size=""/>
+            <assign variable="pin" expression="7777"/>
+            <assign variable="login" expression="&quot;Ziyovuddinxon&quot;"/>
+            <assign variable="a" expression="1"/>
+            <output expression="&quot;Loginni kiriting&quot;" newline="True"/>
+            <input variable="logi"/>
+            <output expression="&quot;Parolongizni kiriting.&quot;" newline="True"/>
+            <input variable="parol"/>
+            <assign variable="b" expression="false"/>
+            <if expression="pin != parol or login != logi">
+                <then>
+                    <while expression="a &gt; 0">
+                        <if expression="pin == parol and login == logi">
+                            <then>
+                                <output expression="&quot;Login va parol to'g'ri.&quot;" newline="True"/>
+                                <output expression="&quot;Kirishingiz mumkin.&quot;" newline="True"/>
+                                <assign variable="a" expression="0"/>
+                            </then>
+                            <else>
+                                <output expression="&quot;Login yoki parol xato.&quot;" newline="True"/>
+                                <output expression="&quot;Qayta urinib ko'ring.&quot;" newline="True"/>
+                                <output expression="&quot;Loginni kiriting&quot;" newline="True"/>
+                                <input variable="logi"/>
+                                <output expression="&quot;Parolongizni kiriting.&quot;" newline="True"/>
+                                <input variable="parol"/>
+                            </else>
+                        </if>
+                    </while>
+                </then>
+                <else>
+                    <assign variable="b" expression="true"/>
+                    <output expression="&quot;Login va parol to'g'ri.&quot;" newline="True"/>
+                    <output expression="&quot;Kirishingiz mumkin.&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
